@@ -772,10 +772,10 @@
             <line x1="42" y1="44" x2="62" y2="24" stroke="var(--color-t1)" stroke-width="4" stroke-linecap="round"/>
             <circle cx="42" cy="44" r="5.5" fill="var(--color-t1)"/>
           </svg>
-          <p>Multimodal models already carry a signal for when they are guessing. <b><span class="brand">UMPIRE</span> reads that signal the same way for every modality</b>, so adding a new modality doesn't mean building a new uncertainty tool.</p>
+          <p>Multimodal models already carry a signal for when they are guessing. <b><span class="brand">UMPIRE</span> reads that signal the same way for every modality</b>, so one uncertainty tool keeps working as you add new ones.</p>
         </div>
 
-        <p>Using it takes a few steps: sample two to five answers, keep the final-layer embeddings and sequence probabilities you already have, compute one small log-determinant, and set a threshold once on unlabeled data. If you later swap an image model for a speech, video or image-generation model, the uncertainty pipeline stays the same.</p>
+        <p>Using it takes a few steps: sample two to five answers, keep the final-layer embeddings and sequence probabilities you already have, compute one small log-determinant, and set a threshold once on unlabeled data. Answers above the threshold go to a reviewer, and the rest go straight to the user.</p>
       </section>
 
       <!-- ===================== 6. LIMITATIONS ===================== -->
